@@ -1,0 +1,23 @@
+package org.example.taskmanagerg2.model;
+
+import jakarta.persistence.Id;
+import jakarta.persistence.MappedSuperclass;
+import org.hibernate.annotations.UuidGenerator;
+
+import java.util.UUID;
+
+@MappedSuperclass
+public class BaseEntity {
+
+    public UUID getId() {
+        return id;
+    }
+
+    public void setId(UUID id) {
+        this.id = id;
+    }
+
+    @Id
+    @UuidGenerator
+    private UUID id;
+}

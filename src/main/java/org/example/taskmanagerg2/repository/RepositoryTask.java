@@ -1,0 +1,11 @@
+package org.example.taskmanagerg2.repository;
+
+import org.example.taskmanagerg2.model.Task;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.UUID;
+
+@Repository
+public interface RepositoryTask extends JpaRepository<Task, UUID> {
+}
